@@ -52,7 +52,7 @@ All keys can be changed in the settings (Ctrl+F10).
 
 ## Credits
 
-- Track following based on [Railway Safety Gadgets](https://github.com/Vlados-Ddos/Railway-Safety-Gadgets) by Vlados-Ddos / 7Vlad7 ([MIT License](LICENSE-Railway-Safety-Gadgets.txt))
+- Track following based on [Railway Safety Gadgets](https://github.com/Vlados-Ddos/Railway-Safety-Gadgets) by Vlados-Ddos / 7Vlad7 ([its licence](Fremdlizenzen/LICENSE-Railway-Safety-Gadgets.txt))
 - Voice: Thorsten-Voice by Thorsten Müller (CC0), made with Piper
 - Figures after the public rules ÖBB 50.02.07 and DB 483.0101
 - DV Signals by Wiz and B0SS, Custom Item Mod by Tostiman, Unity Mod Manager by newman55
