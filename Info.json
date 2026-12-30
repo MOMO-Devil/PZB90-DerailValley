@@ -1,0 +1,22 @@
+{
+  "Id": "PZB90",
+  "DisplayName": "PZB 90",
+  "Author": "MOMO1Deviluke20048422",
+  "Version": "0.4.1",
+  "ManagerVersion": "0.27.3",
+  "HomePage": "https://www.nexusmods.com/derailvalley/mods/1963",
+  "AssemblyName": "PZB90.dll",
+  "EntryMethod": "PzbMod.Main.Load",
+  "Requirements": [
+    "custom_item_mod",
+    "DVSignals"
+  ],
+  "LoadAfter": [
+    "custom_item_mod",
+    "DVSignals",
+    "DoubleTrack",
+    "ShopRework",
+    "CareerRework"
+  ],
+  "MultiplayerCompatibility": "All"
+}
